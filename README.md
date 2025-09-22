@@ -6,7 +6,7 @@
 
 This project serves as a complete, full-featured blog website where users can sign up, log in, create their own posts, and interact with content from others. It is built following Django's best practices, featuring a modular app-based structure for maintainability and scalability.
 
-## ✨ Key Features
+## ✨ Key Feature:
 
 - **User Authentication**: Secure user registration, login, and logout functionality.
 - **Profile Management**: Users can create and update their profiles.
@@ -15,7 +15,7 @@ This project serves as a complete, full-featured blog website where users can si
 - **Admin Interface**: Utilizes Django's built-in admin panel for powerful site management.
 - **Modular Design**: Organized into distinct `blog` and `users` apps for clear separation of concerns.
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack:
 
 - **Backend Language**: **Python** `3.8+`
 - **Web Framework**: **Django**
@@ -23,7 +23,7 @@ This project serves as a complete, full-featured blog website where users can si
 - **Frontend**: **HTML5** & **CSS3** (served via Django Templates)
 - **File Serving**: Django Static & Media Files management
 
-## 🚀 Getting Started
+## 🚀 Getting Started:
 
 To get a local copy up and running, follow these simple steps.
 
